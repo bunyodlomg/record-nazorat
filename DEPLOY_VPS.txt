@@ -175,7 +175,7 @@ nano .env
 #   CLIENT_URL=https://recordspeaking.uz
 #   CORS_ORIGINS=https://recordspeaking.uz
 #   WEBAPP_URL=https://recordspeaking.uz
-#   BOT_TOKEN=8330232872:AAGMCMznBhgXy1b-Qq-0ywHE1l5mwW2ycFI
+#   BOT_TOKEN=<BotFather bergan token>
 #   BOT_USERNAME=Record_Nazorat_Bot
 
 # Saqlash: Ctrl+O → Enter → Ctrl+X
